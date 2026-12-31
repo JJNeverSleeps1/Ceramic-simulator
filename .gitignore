@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+/.openai/
+/demo/
+.env
+.env.*
+!.env.example
